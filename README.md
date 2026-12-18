@@ -1,6 +1,6 @@
 # Hi, I'm Anne Fleischer
 
-### Senior Director, Global Pre-Sales & GTM Enablement
+### Global Revenue Enablement & Commercial Excellence Leader | GTM Strategy | AI-Enabled Transformation
 
 Frisco, TX  •  Enterprise SaaS  •  AI-Driven Learning Strategy
 
@@ -8,16 +8,16 @@ Frisco, TX  •  Enterprise SaaS  •  AI-Driven Learning Strategy
 
 ## About Me
 
-I'm an enablement leader with **10+ years designing and scaling global learning and sales enablement programs** for high-growth SaaS organizations. I build the systems that turn product complexity into seller confidence — onboarding, certification, AI-enabled learning paths, and the analytics that prove they actually move revenue.
+I'm an enablement leader with **12+ years designing and scaling global learning and sales enablement programs** for high-growth SaaS organizations. I build the systems that turn product complexity into seller confidence — onboarding, certification, AI-enabled learning paths, and the analytics that prove they actually move revenue.
 
 Currently I lead global enablement at **FinThrive**, where I founded **FinThrive Academy** as a centralized Enablement Center of Excellence supporting sales, pre-sales, and success organizations across our enterprise SaaS portfolio.
 
 ## What I'm Working On
 
-- **FinThrive Academy** — Onboarding, product certification, and ongoing seller development across revenue teams
+- **FinThrive Academy and Everboarding** — Onboarding, product certification, and ongoing seller development across revenue teams
 - **Ecosystem Optimization** - Simplifying and aligning systems of truth, action, and record to enable seamless, one-touch workflows across the field tech stack
 - **MEDDPICC** - Launching MEDDPICC methodology, supported through an integrated tech stack, to enhance deal strength visibility and forecasting
-- **AI in Enablement** — Integrating AI-driven tools and automated workflows into our GTM learning ecosystem (40% reduction in content production time, sustained 97% engagement)
+- **AI Surround** — Integrating AI-driven tools and automated workflows into our field team tech stack and workflow and GTM learning ecosystem (40% reduction in content production time, sustained 97% engagement)
 - **Enablement Analytics** — Executive-level performance dashboards that link learning outcomes directly to revenue metrics and seller productivity
 - **Global Team Leadership** — Building enablement programs across AMER, EMEA, and India
 
