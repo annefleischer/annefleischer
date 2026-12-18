@@ -50,7 +50,7 @@ It's hands-on learning, not a career pivot. But I've been genuinely surprised by
 
 ## Recognition
 
-- **Difference Maker Award** — 1 of 2 company-wide, FinThrive 2025
+- **Difference Maker Award** — 1 of 2 company-wide, FinThrive 2026
 - **President's Club** — FinThrive 2025
 - **Special Contributor Award** — Top 8 company-wide, FinThrive 2024
 - **Vista Equity Best Onboarding Program** — across 35 portfolio companies
